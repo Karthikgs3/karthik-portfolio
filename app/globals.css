@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+/*
+  Design tokens — see design plan.
+  Dark-mode-first, single restrained accent ("signal"), no purple.
+  OKLCH where it helps (accent gradient); hex where precision matters (bg/fg).
+*/
+:root {
+  --bg: #0a0b0d;           /* near-black, cool undertone */
+  --surface: #131417;      /* one step up — panels, not "cards" */
+  --surface-hover: #1a1c20;
+  --border: #212327;
+  --fg: #edeef0;           /* off-white, not pure white */
+  --muted: #8a8f98;
+  --muted-dim: #787c84; /* 4.7:1 on --bg — passes WCAG AA for small text */
+  --signal-start: #3b82f6; /* blue */
+  --signal-end: #22d3ee;   /* cyan */
+  --signal: #3b82f6;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-hover: var(--surface-hover);
+  --color-border: var(--border);
+  --color-fg: var(--fg);
+  --color-muted: var(--muted);
+  --color-muted-dim: var(--muted-dim);
+  --color-signal: var(--signal);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+html {
+  color-scheme: dark;
+}
+
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-sans);
+}
+
+/* Signature gradient — used sparingly: status line, active states, primary CTA edge */
+.signal-gradient {
+  background-image: linear-gradient(90deg, var(--signal-start), var(--signal-end));
+}
+
+.signal-gradient-text {
+  background-image: linear-gradient(90deg, var(--signal-start), var(--signal-end));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Visible, deliberate focus ring — not the browser default, not removed */
+:focus-visible {
+  outline: 2px solid var(--signal);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+::selection {
+  background: color-mix(in oklch, var(--signal) 25%, transparent);
+  color: var(--fg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
