@@ -72,6 +72,6 @@ http://localhost:3000
 ## 📫 Connect With Me
 
 - 🌐 **Portfolio:** https://karthik-portfolio-brown.vercel.app/
-- 💼 **LinkedIn:** *(Add your LinkedIn profile URL)*
+- 💼 **LinkedIn:** linkedin.com/in/karthikgsharma043
 - 💻 **GitHub:** https://github.com/Karthikgs3
 - 📧 **Email:** karthikgsharma043@gmail.com
