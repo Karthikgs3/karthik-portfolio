@@ -9,14 +9,19 @@
  * component treats these as optional and only renders a link if present.
  */
 
-export type Project = {
+export interface Project {
   slug: string;
   title: string;
   summary: string;
-  description: string;
+
+  description?: string;
+
   stack: string[];
-  features: string[];
-  featured?: boolean;
+
+  features?: string[];
+
+  featured: boolean;
+
   github?: string;
   live?: string;
 };

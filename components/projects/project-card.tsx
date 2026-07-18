@@ -1,6 +1,6 @@
-import { ArrowUpRight, Code2 } from "lucide-react";
 import { Reveal } from "@/components/motion/reveal";
 import type { Project } from "@/data/projects";
+import { ArrowUpRight, Code2 } from "lucide-react";
 import { ProjectVisual } from "./project-visual";
 
 export function FeaturedProjectCard({ project }: { project: Project }) {
@@ -19,11 +19,13 @@ export function FeaturedProjectCard({ project }: { project: Project }) {
             {project.title}
           </h3>
           <p className="mt-3 text-muted leading-relaxed">
-            {project.description}
+            {project.description && (
+  <p>{project.description}</p>
+)}
           </p>
 
           <ul className="mt-5 flex flex-col gap-2">
-            {project.features.map((feature) => (
+            {project.features?.map((feature) => (
               <li
                 key={feature}
                 className="flex gap-2.5 text-sm text-muted leading-relaxed"
