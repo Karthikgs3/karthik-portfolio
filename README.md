@@ -1,20 +1,77 @@
-# Karthik G Sharma — Portfolio
+# Karthik G Sharma – Portfolio
 
-A full-stack engineer's portfolio built with Next.js, TypeScript, Tailwind CSS, Framer Motion, and Lenis.
+A modern and responsive portfolio showcasing my projects, technical skills, and experience as a Software Engineer.
 
-This portfolio is based on [Achyut Katiyar's Portfolio Template](https://github.com/achyut21/portfolio-website) for its engineering architecture and animation conventions, rebuilt with an original design system, content, and visual identity.
+## 🌐 Live Website
 
-Design & Development (this version): Karthik G Sharma
-Original template design & engineering reference: [Achyut Katiyar](https://github.com/achyut21)
+**https://karthik-portfolio-brown.vercel.app/**
 
-## Stack
-Next.js 16 · React 19 · TypeScript · Tailwind CSS v4 · Framer Motion · Lenis · Geist Sans/Mono
+---
 
-## Getting started
+## 🚀 About
+
+This portfolio showcases my work in software engineering, including full-stack development, backend systems, and AI-powered applications. It features my projects, technical skills, professional experience, and resume in a clean, responsive interface.
+
+---
+
+## 🛠️ Built With
+
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+- Framer Motion
+- Java
+- Python
+- FastAPI
+- Node.js
+- Express.js
+- PostgreSQL
+- MongoDB
+- MySQL
+- AWS
+- LangChain
+- ChromaDB
+
+---
+
+## 💻 Run Locally
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Karthikgs3/karthik-portfolio.git
+```
+
+Navigate to the project:
+
+```bash
+cd karthik-portfolio
+```
+
+Install dependencies:
+
 ```bash
 npm install
+```
+
+Start the development server:
+
+```bash
 npm run dev
 ```
 
-## Status
-Section 1 of 8 — Foundation (design tokens, type system, nav, footer, smooth scroll, motion primitives, signature status-line element).
+Open your browser and visit:
+
+```
+http://localhost:3000
+```
+
+---
+
+## 📫 Connect With Me
+
+- 🌐 **Portfolio:** https://karthik-portfolio-brown.vercel.app/
+- 💼 **LinkedIn:** *(Add your LinkedIn profile URL)*
+- 💻 **GitHub:** https://github.com/Karthikgs3
+- 📧 **Email:** karthikgsharma043@gmail.com
