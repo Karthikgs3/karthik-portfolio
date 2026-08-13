@@ -53,6 +53,38 @@ export const projects: Project[] = [
 
 
 {
+  slug: "springboot-kubernetes-backend",
+
+  title: "Spring Boot Kubernetes Backend",
+
+  summary: "Containerized Spring Boot and PostgreSQL backend deployed on Kubernetes.",
+
+  description:
+    "A cloud-native backend application containerized with Docker and deployed to Kubernetes using Minikube. Implemented service discovery, 3-replica scaling, persistent PostgreSQL storage, Kubernetes Secrets, health probes, rolling updates, and self-healing.",
+
+  stack: [
+    "Java",
+    "Spring Boot",
+    "PostgreSQL",
+    "Docker",
+    "Kubernetes",
+    "Minikube",
+  ],
+
+  features: [
+    "Dockerized Spring Boot backend and deployed the image to a local Kubernetes cluster",
+    "3-replica backend deployment with ClusterIP service discovery and rolling updates",
+    "Persistent PostgreSQL storage using PVC, Kubernetes Secrets, and automated Pod recovery",
+    "Startup, liveness, and readiness probes with REST API and database persistence validation",
+  ],
+
+  featured: true,
+
+  github: "https://github.com/Karthikgs3/springboot-kubernetes-backend",
+},
+
+
+{
   slug: "ai-interview",
   title: "AI Interview Platform",
   summary:
